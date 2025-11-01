@@ -7,6 +7,14 @@
     "icon": "./icon-renew.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "locales": {
+      "ko": {
+        "displayName": "약먹을시간"
+      },
+      "en": {
+        "displayName": "MedicineAlarm+"
+      }
+    },
     "splash": {
       "image": "./icon-renew.png",
       "resizeMode": "contain",
@@ -15,7 +23,7 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.medicinealarm.app",
-      "buildNumber": "6",
+      "buildNumber": "7",
       "config": {
         "usesNonExemptEncryption": false,
         "googleMobileAdsAppId": "ca-app-pub-2370970221825852~8970383900"
